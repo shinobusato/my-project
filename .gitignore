@@ -1,0 +1,21 @@
+# AWS系
+.aws/
+
+# キャッシュ
+.cache/
+
+# SSHキー
+.ssh/
+
+# ログ
+*.log
+
+# Python（今後用）
+__pycache__/
+*.pyc
+
+# OS系
+.DS_Store
+
+# 一時ファイル
+*.swp
